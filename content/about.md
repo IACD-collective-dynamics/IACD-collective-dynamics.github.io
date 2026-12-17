@@ -19,7 +19,9 @@ The association acts selflessly and pursues exclusively non-profit purposes.
 
 ## Founding members
 
-The IACD was founded by 24 members on 18 June 2026, during the steering committee meeting at [TGF26 in Bristol]({{< relref "/news/tgf26" >}}).
+The IACD was founded by 24 members on 18 June 2026, during the steering committee meeting at [TGF26 in Bristol]({{< relref "/news/tgf26" >}}):
+
+Cécile Appert-Rolland, Nikolai Bode, Thomas Chatagnon, Tao Chen, Mohcine Chraibi, Alessandro Corbetta, Iñaki Echeverría Huarte, Claudio Feliciani, Zhijian Fu, Ángel Garcimartín, Pavel Hrabák, Angelika Kneidl, Gerta Köster, Jean-Patrick Lebacque, Jian Ma, Alexandre Nicolas, Andreas Schadschneider, Armin Seyfried, Antoine Tordeux, Martin Treiber, Chuanzhi Xie, Francesco Maria Zanlungo, Jun Zhang, Iker Zuriguel.
 
 ## Governance
 
